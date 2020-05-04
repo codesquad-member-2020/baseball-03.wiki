@@ -1,1 +1,1 @@
-Welcome to the baseball-03 wiki!
+[데일리 스크럼](https://github.com/codesquad-member-2020/baseball-03/wiki/데일리-스크럼)
